@@ -531,23 +531,9 @@ main {
     .resumo-card { padding: 0.8rem; }
 }
 /* =========================================================
-   Aba Beauty Week
+   Tabela com vigência/desconto (.bw-table), usada pela aba
+   Semana Outlet — veio da antiga aba Beauty Week
    ========================================================= */
-#panel-beautyweek .empty-msg {
-    text-align: center;
-    color: #999;
-    font-size: 0.9rem;
-    padding: 20px 0;
-}
-
-#bw-section { border-top-color: var(--primary-pink); }
-
-#bw-section .btn-export:hover {
-    background-color: var(--primary-pink);
-    border-color: var(--dark-pink);
-    color: var(--dark-pink);
-}
-
 .resumo-futuro { border-left-color: #ffb74d; }
 .resumo-futuro .resumo-num { color: #e65100; }
 
@@ -612,23 +598,6 @@ main {
     color: var(--dark-pink);
     font-size: 0.8rem;
 }
-
-/* Alerta de Beauty Week nos cards da aba "Promoções do Ciclo"
-   (item liberado no +L+B ou Curva A que está/entra na Beauty Week) */
-.alerta-bw {
-    margin-top: 8px;
-    padding: 6px 8px;
-    background: #fff3e0;
-    border-left: 3px solid #fb8c00;
-    border-radius: 6px;
-    font-size: 0.72rem;
-    line-height: 1.35;
-    color: #a14600;
-    font-weight: 600;
-}
-
-.alerta-bw span { display: block; }
-.alerta-bw span + span { margin-top: 4px; }
 
 /* Espaçamento menor para as 9 colunas caberem sem rolagem a partir de ~1000px */
 .bw-table thead th,
